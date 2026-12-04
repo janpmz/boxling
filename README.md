@@ -30,7 +30,7 @@ brew install --cask janpmz/tap/boxling
 
 ### macOS installer
 
-[Download Boxling (.pkg)](https://github.com/janpmz/boxling/releases/download/v0.1.2/Boxling-0.1.2-arm64.pkg)
+[Download Boxling (.pkg)](https://github.com/janpmz/boxling/releases/download/v0.1.3/Boxling-0.1.3-arm64.pkg)
 
 ## How it works
 
@@ -83,7 +83,7 @@ Browse files in the box.
 
 ```text
 $ boxling
-Boxling 0.1.2 — a small Linux workspace on your Mac
+Boxling 0.1.3 — a small Linux workspace on your Mac
 
 Usage: boxling <command>
 
