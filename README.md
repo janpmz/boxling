@@ -30,7 +30,7 @@ brew install --cask janpmz/tap/boxling
 
 ### macOS installer
 
-[Download Boxling (.pkg)](https://github.com/janpmz/boxling/releases/download/v0.1.4/Boxling-0.1.4-arm64.pkg)
+[Download Boxling (.pkg)](https://github.com/janpmz/boxling/releases/download/v0.1.5/Boxling-0.1.5-arm64.pkg)
 
 ## How it works
 
@@ -38,7 +38,7 @@ Apps inside a box are blocked from accessing your Mac and local network.
 
 ![A Boxling Debian box runs Node.js on your Mac. The box can reach the public internet. Access to Mac files, Mac services, and the local network is blocked by default.](images/isolated-workspace.png)
 
-File transfers and shell access require approval with Touch ID or your password.
+Use Touch ID or your password to approve file transfers, terminal access, and SSH sessions.
 
 ![Boxling operations: boxling enter, boxling import, and boxling export each require Touch ID or password approval.](images/approved-operations.png)
 
@@ -77,13 +77,17 @@ Browse files in the box.
 
 ![Boxling file browser showing a workspace folder and its context menu.](images/boxling-file-browser.png)
 
+## Connect via SSH
+
+Choose **Connect via SSH…** from the box menu, approve the connection, then copy the command into your Mac terminal. You can also use the displayed host name in an editor that supports SSH. The connection stays available until you disconnect, stop the box, or quit Boxling.
+
 ## Commands
 
 [Boxling CLI on GitHub](https://github.com/janpmz/boxling-cli)
 
 ```text
 $ boxling
-Boxling 0.1.4 — a small Linux workspace on your Mac
+Boxling 0.1.5 — a small Linux workspace on your Mac
 
 Usage: boxling <command>
 
